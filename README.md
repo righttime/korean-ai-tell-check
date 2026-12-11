@@ -1,5 +1,9 @@
 <div align="center">
 
+<p align="center"><img src="assets/hero.png" alt="한국어 AI 흔적 판정기" width="640"></p>
+
+
+
 # korean-ai-tell-check
 
 **한국어 AI 흔적 판정기** — LLM 없이, 0.1초, 결정적으로 채점합니다.

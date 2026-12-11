@@ -1,5 +1,9 @@
 <div align="center">
 
+<p align="center"><img src="assets/hero.png" alt="Korean AI-writing tell detector" width="640"></p>
+
+
+
 # korean-ai-tell-check
 
 **Korean AI-writing tell detector** — scores Korean text for LLM writing patterns.
